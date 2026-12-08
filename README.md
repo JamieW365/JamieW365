@@ -8,7 +8,7 @@
  
 <a href="https://www.linkedin.com/in/jamie-welch/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" title="LinkedIn"></a>
 &nbsp;&nbsp;
-<a href="mailto:you@example.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" title="Email"></a>
+<a href="mailto:jamiewelch1011@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" title="Email"></a>
 &nbsp;&nbsp;
 <a href="https://YOUR-SITE"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/chrome/chrome-original.svg" width="48" height="48" alt="Portfolio" title="Portfolio"></a>
  
@@ -18,14 +18,14 @@
  
 ## 🚀 About Me
  
-[Two or three sentences on your background, what you’re good at and the opportunity you’re looking for.]
+With four years of advanced analytics experience within market research, and a further four years of full-stack experience developing financial systems, I combine excellent technical skills with the ability to deliver and communicate powerful insights from complex datasets. As somebody who is inherently curious and adaptable, I find the fast-evolving landscape as an exciting challenge to learn and grow my capabilities.
  
-- 🌱 Currently learning: **[topic]**
-- 🎯 Open to: **[roles]**
+- 🌱 Currently learning: **Cloud Computing**
+- 🎯 Open to roles in: **Data Science and Quantitative Development / Research**
  
 ## 🔭 Currently Working On
  
-- **[Project name]**: [What it does and the problem it solves]
+- **Sentim**: A productionized NLP engine that tracks brand sentiment over time through multi-sourced reviews (Yelp/Google/Trustpilot). Utilises HuggingFace transformers.
 - **[Second project or course]**: [What you’re building or learning]
  
 ## 💼 Experience
