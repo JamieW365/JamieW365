@@ -15,9 +15,7 @@
 </div>
  
 ---
- 
-## 🚀 About Me
- 
+
 With four years of advanced analytics experience within market research, and a further four years of full-stack experience developing financial systems, I combine excellent technical skills with the ability to deliver and communicate powerful insights from complex datasets. As somebody who is inherently curious and adaptable, I find the fast-evolving landscape as an exciting challenge to learn and grow my capabilities.
  
 - 🌱 Currently learning: **Cloud Computing**
@@ -28,16 +26,7 @@ With four years of advanced analytics experience within market research, and a f
 - **Sentim**: A productionized NLP engine that tracks brand sentiment over time through multi-sourced reviews (Yelp/Google/Trustpilot). Utilises HuggingFace transformers.
 - **[Second project or course]**: [What you’re building or learning]
  
-## 💼 Experience
- 
-| When | Role | Highlight |
-|---|---|---|
-| [Years] | **[Role]**, [Organisation] | [Achievement with a measurable result] |
-| [Years] | **[Role or course]**, [Organisation] | [What you delivered or learned] |
- 
 ## 🛠️ Skills & Tools
- 
-*Replace these examples with the ones you actually use.*
  
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
